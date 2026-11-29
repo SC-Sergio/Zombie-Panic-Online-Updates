@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "manifest": {
+  "format": 1,
+  "app": "ZombiePanicOnline",
+  "channel": "stable",
+  "version": "1.0.0-rc7.1",
+  "net_version": "1.0.0-rc7",
+  "title": "Zombie Panic Online V1.0-RC7.1",
+  "notes": "Zombie Panic Online V1.0 RC7.1 — Actualizaciones automáticas\n\n- Nueva opción ACTUALIZACIONES en el lanzador: versión instalada, versión disponible y novedades.\n- Al abrir el lanzador se comprueba solo si hay una versión nueva (punto verde en el botón).\n- ACTUALIZAR AHORA descarga, verifica (SHA-256 y firma digital), instala y vuelve a abrir el lanzador.\n- Se conservan tu ROM, controles, configuración, grabaciones e informes.\n- Nunca se actualiza durante una partida ni con una sala abierta.\n- Si algo falla, se recupera sola la versión anterior; también puedes volver a ella a mano.\n\nEl juego, los personajes, la campaña y el modo online son los mismos que en RC7 (RC7 y RC7.1 pueden jugar juntos).\nSi vienes de RC7, instala esta versión una vez a mano; a partir de aquí, las siguientes llegarán por ACTUALIZACIONES.",
+  "published": "2026-11-29T07:46:52Z",
+  "installer": {
+   "name": "ZombiePanicOnline-V1.0-RC7.1-Setup.exe",
+   "size": 15377841,
+   "sha256": "7f36042ee846530bb8899d28ff51c51d01824e8d8b34d7840c06deef3944794c",
+   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc7.1/ZombiePanicOnline-V1.0-RC7.1-Setup.exe"
+  }
+ },
+ "key_id": "8578e77898dbde33",
+ "signature": "ZbNV7Y+WAHbU3crWnz+zMNm8SY8WRj2nF5jtayT3fUyi9cjn+UzY+M205Ycl5kBPmpiKgMtwp8NVS25iw7KfBw=="
+}
