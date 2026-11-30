@@ -4,18 +4,18 @@
   "format": 1,
   "app": "ZombiePanicOnline",
   "channel": "stable",
-  "version": "1.0.0-rc8",
-  "net_version": "1.0.0-rc8",
-  "title": "Zombie Panic Online V1.0-RC8",
-  "notes": "## Zombie Panic Online V1.0 RC8\n\nActualización basada en nuestra primera partida real a tres. **Todos debéis tener RC8 para jugar juntos** (no se conecta con RC7/RC7.1).\n\n**Novedades**\n- **Imagen grande**: nueva ventana de juego acelerada. Modo *Panorámico HD* (por defecto) con la imagen lo más grande posible y modo *Clásico* 4:3. ESC abre el menú, F11 pantalla completa, F6 cambia de modo.\n- **HUD de 4 jugadores igualados** con vuestros nombres: vida, vidas, arma, munición, objeto, llaves y puntuación.\n- **P3 y P4 ya no se salen de la pantalla**: la cámara sigue a todo el grupo.\n- **Nombre del jugador**: Configuración → General.\n- **Código de sala de 7 cifras**: el anfitrión lo dicta; los demás lo escriben en *Unirse a partida → Buscar sala*. La invitación larga sigue disponible.\n- **Reiniciar nivel**: ESC → Reiniciar nivel; en línea se vota y se reinicia a la vez en todos los PCs.\n- **Armas compartidas** (opción de la sala): lo que recoge uno lo recibe todo el equipo. Llaves, objetos, botiquines y vidas no se duplican.\n- **Controles**: Configuración → Controles (teclado, mando con dibujo y remapeo, prueba en vivo). Mandos Xbox, PlayStation y Switch. Con mando, ahora **A/✕ dispara** (se puede volver a la distribución SNES).\n- **Axel y Mika** ya no se convierten en Zeke/Julie en ciertas poses (la transformación en monstruo se mantiene).\n\n**Aún no disponible**: exploración libre con cámara propia por jugador y panorámico extendido. Puede quedar a veces una puerta EXIT visible tras salir un jugador (no bloquea el nivel).\n\nLa primera vez que abras el juego tras actualizar se vuelve a preparar tu ROM (unos segundos). Tus controles, ROM, volumen y grabaciones se conservan.",
-  "published": "2026-11-30T06:28:18Z",
+  "version": "1.0.0-rc9",
+  "net_version": "1.0.0-rc9",
+  "title": "Zombie Panic Online V1.0-RC9",
+  "notes": "## Zombie Panic Online V1.0 RC9\n\n**Todos debéis tener RC9 para jugar juntos** (no se conecta con RC8: cambian las puertas y la versión de red).\n\n**Novedades**\n- **Puerta EXIT fantasma corregida**: cuando varias puertas aparecían juntas, la de un jugador podía quedarse abierta tras\n  salir. Ahora cada puerta sirve a un solo jugador y siempre se cierra (probado con todos los órdenes de salida de 3 y 4\n  jugadores, incluida nuestra partida real del nivel 2).\n- **Panorámico extendido de verdad** (Configuración → Vídeo, o F6 en partida): más escenario real a izquierda y derecha,\n  con sus enemigos reales, sin estirar nada. Solo cambia lo que ves en tu PC.\n- **Sin HUD duplicado**: el marcador original de la consola (arriba) ya no se superpone al HUD de 4 jugadores. Se puede\n  volver a mostrar: ESC → «HUD original de la consola», o Configuración → Vídeo.\n- Imagen de juego dibujada por un renderer propio que reproduce exactamente la del juego (comprobado píxel a píxel).\n\n**Sigue en pruebas (no disponible todavía)**: exploración libre con cámara propia para cada jugador. Funciona en el\nlaboratorio (vistas independientes, puertas individuales, sincronización entre 2–4 procesos), pero falta probarla en\npartidas reales antes de ofrecerla.\n\nLa primera vez que abras el juego tras actualizar se vuelve a preparar tu ROM (unos segundos). Tus controles, ROM,\nnombre, volumen, preferencias de vídeo y grabaciones se conservan. Las grabaciones de RC8 se reproducen con RC8.",
+  "published": "2026-11-30T10:53:55Z",
   "installer": {
-   "name": "ZombiePanicOnline-V1.0-RC8-Setup.exe",
-   "size": 16386335,
-   "sha256": "90f71173a4467f930aa05ad5b553624a174421b2b8e71ccc6190d10c3ffe246f",
-   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc8/ZombiePanicOnline-V1.0-RC8-Setup.exe"
+   "name": "ZombiePanicOnline-V1.0-RC9-Setup.exe",
+   "size": 16409406,
+   "sha256": "c2a1fb156110b401d504cb4a2ccd7f81de247248c58c3cefad3965fd29b269b6",
+   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc9/ZombiePanicOnline-V1.0-RC9-Setup.exe"
   }
  },
  "key_id": "8578e77898dbde33",
- "signature": "W5+/NcNltOHSTTG+0mSuncHKvZX/cYROhP67ImSwmou35GIpsPyPE6SRpxdNwc/SidlQdBfGgQ8ENyUjeGJgBQ=="
+ "signature": "8nEWIxAk0SlPUmgjV0x3Lnb6tPC+vc4PwN2FG/fGxQi1oxU1tS08hweedmtkosuENQhSg3boWHji+HbiEVosCg=="
 }
