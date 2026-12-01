@@ -4,18 +4,18 @@
   "format": 1,
   "app": "ZombiePanicOnline",
   "channel": "stable",
-  "version": "1.0.0-rc12",
-  "net_version": "1.0.0-rc12",
-  "title": "Zombie Panic Online V1.0-RC12",
-  "notes": "Zombie Panic Online V1.0 RC12 — AUDIO ESPACIAL y VOLVER A LA PARTIDA\n\nNovedades\n- Audio espacial: cada uno oye lo que pasa cerca de SU personaje. Tus disparos y acciones siempre a volumen completo;\n  los de tus amigos y los enemigos se atenúan con la distancia y suenan a la izquierda o a la derecha. La música no\n  cambia. CONFIGURACIÓN → AUDIO: volumen general, música, efectos, alcance y paneo; también se activa/desactiva con ESC.\n- Si a alguien se le corta la conexión (o se le cierra el juego), la partida queda EN ESPERA para todos hasta 3 minutos.\n  Vuelve solo, o desde el lanzador con «VOLVER A LA PARTIDA»: recupera su personaje exactamente donde estaba y todos\n  siguen desde el mismo momento. Nadie más puede quedarse con su personaje.\n- CONTINUAR PARTIDA muestra la compatibilidad de cada guardado, el respaldo anterior y el tiempo de juego.\n\nCompatibilidad\n- Vuestras partidas guardadas con RC11 se continúan tal cual en RC12 (comprobado: misma partida, mismos resultados).\n- Todos deben actualizar a RC12 para jugar juntos. Se conservan ROM, controles, apodos, ajustes, grabaciones, guardados\n  e informes.",
-  "published": "2026-12-01T13:07:37Z",
+  "version": "1.0.0-rc13",
+  "net_version": "1.0.0-rc13",
+  "title": "Zombie Panic Online V1.0-RC13",
+  "notes": "## Zombie Panic Online 1.0.0-rc13\n\n**Combate para los cuatro jugadores.**\n\n- Los **POLOS** (y tomates, platos y cubiertos) ya funcionan con AXEL en cualquier puesto. Antes AXEL gastaba munición y hacía la animación, pero el polo no salía.\n- Las explosiones de las **latas de refresco** puntúan para quien las lanza.\n- **P3 y P4 cobran sus propias bonificaciones de fin de nivel** (destrucción masiva, no bazooka, desbrozadora, marcianos, Frankenstein, vampiro, aliens…) y sus bajas cuentan para las de equipo.\n- **Exploración libre**: más enemigos reaccionan a un jugador aislado y el sonido ambiental se oye cerca de cualquiera de los cuatro.\n- Tus **partidas guardadas** de RC11 y RC12 siguen funcionando (continúan con la misma cantidad de jugadores).\n\nTodos debéis actualizar a 1.0.0-rc13 para jugar juntos. Pendiente: las poses de AXEL y MIKA saltando a la piscina aún usan el arte original; jefes después del nivel 8 sin comprobar con 4 jugadores.",
+  "published": "2026-12-01T18:54:14Z",
   "installer": {
-   "name": "ZombiePanicOnline-V1.0-RC12-Setup.exe",
-   "size": 16516477,
-   "sha256": "6e32bf7fb87181016d1afbc3ae77b7eb0429c2b60f9228972db2c98fdc91566c",
-   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc12/ZombiePanicOnline-V1.0-RC12-Setup.exe"
+   "name": "ZombiePanicOnline-V1.0-RC13-Setup.exe",
+   "size": 16526021,
+   "sha256": "3725009d93f49301ab21a620f60df0b40a77827242b9182fb0a943e7f376d8c8",
+   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc13/ZombiePanicOnline-V1.0-RC13-Setup.exe"
   }
  },
  "key_id": "8578e77898dbde33",
- "signature": "heoYffT3QRqfTM8218L37vXVJfAeYRrF601E0US6sq+7YRuj2buMPIR8TGXFlv1wcrwpTBGyRICdnGpm3/ELAA=="
+ "signature": "pygQMdQOcQFPbrh/bod7WR0+oMvl7aevlwDANF+HRaE6Ew2htpIr8ZxTGq8Ehfd5Npvg4Dy4VLpDt8Akbo/NDg=="
 }
