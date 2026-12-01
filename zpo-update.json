@@ -4,18 +4,18 @@
   "format": 1,
   "app": "ZombiePanicOnline",
   "channel": "stable",
-  "version": "1.0.0-rc13",
-  "net_version": "1.0.0-rc13",
-  "title": "Zombie Panic Online V1.0-RC13",
-  "notes": "## Zombie Panic Online 1.0.0-rc13\n\n**Combate para los cuatro jugadores.**\n\n- Los **POLOS** (y tomates, platos y cubiertos) ya funcionan con AXEL en cualquier puesto. Antes AXEL gastaba munición y hacía la animación, pero el polo no salía.\n- Las explosiones de las **latas de refresco** puntúan para quien las lanza.\n- **P3 y P4 cobran sus propias bonificaciones de fin de nivel** (destrucción masiva, no bazooka, desbrozadora, marcianos, Frankenstein, vampiro, aliens…) y sus bajas cuentan para las de equipo.\n- **Exploración libre**: más enemigos reaccionan a un jugador aislado y el sonido ambiental se oye cerca de cualquiera de los cuatro.\n- Tus **partidas guardadas** de RC11 y RC12 siguen funcionando (continúan con la misma cantidad de jugadores).\n\nTodos debéis actualizar a 1.0.0-rc13 para jugar juntos. Pendiente: las poses de AXEL y MIKA saltando a la piscina aún usan el arte original; jefes después del nivel 8 sin comprobar con 4 jugadores.",
-  "published": "2026-12-01T18:54:14Z",
+  "version": "1.0.0-rc14",
+  "net_version": "1.0.0-rc14",
+  "title": "Zombie Panic Online V1.0-RC14",
+  "notes": "## Zombie Panic Online 1.0.0-rc14\n\n**Combate de cuatro jugadores sin perder munición, y AXEL y MIKA en el agua.**\n\n- Cuando los cuatro disparan sin parar en zonas muy llenas, el motor original se quedaba sin «hilos» (24): el disparo gastaba munición pero no salía, y además algunos enemigos o vecinos no aparecían. Ahora **nunca se gasta munición sin disparar**: si no cabe, el disparo sale en cuanto hay sitio (normalmente unos fotogramas después) y el juego reserva margen para que enemigos, vecinos y puertas sigan apareciendo.\n- **CAJA DE PANDORA**: con el motor lleno podía dejar al jugador congelado el resto del nivel. Corregido. El **SEÑUELO** ya no se gasta sin aparecer.\n- Corregido un caso del juego original que podía dejar un nivel **sin puerta de salida** si el motor estaba lleno justo cuando aparecía un vecino.\n- **MIKA nadando** ya tiene su pelo cobrizo, su pinza azul y su chaqueta índigo (antes se veía la gorra roja de Julie). **AXEL nadando** ya no tiene las ondas del agua pintadas de negro.\n- Tus **partidas guardadas** de RC11, RC12 y RC13 siguen funcionando (el cambio de la ROM es solo de arte).\n\nTodos debéis actualizar a 1.0.0-rc14 para jugar juntos. Pendiente: jefes después del nivel 8 sin comprobar con 4 jugadores.",
+  "published": "2026-12-01T21:59:24Z",
   "installer": {
-   "name": "ZombiePanicOnline-V1.0-RC13-Setup.exe",
-   "size": 16526021,
-   "sha256": "3725009d93f49301ab21a620f60df0b40a77827242b9182fb0a943e7f376d8c8",
-   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc13/ZombiePanicOnline-V1.0-RC13-Setup.exe"
+   "name": "ZombiePanicOnline-V1.0-RC14-Setup.exe",
+   "size": 16524478,
+   "sha256": "8bf0953d6d16d1557e8bd64ea17659b265f0ef04187b78ec9247ab0666d4c398",
+   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc14/ZombiePanicOnline-V1.0-RC14-Setup.exe"
   }
  },
  "key_id": "8578e77898dbde33",
- "signature": "pygQMdQOcQFPbrh/bod7WR0+oMvl7aevlwDANF+HRaE6Ew2htpIr8ZxTGq8Ehfd5Npvg4Dy4VLpDt8Akbo/NDg=="
+ "signature": "pIlKP33lhfcXHtxGZ4/We2hz1OJWLS7wfOHj+muKKJmxThWeUkzonF4mvpkdaYBwaoNhaHMNStdop38bBCuFAA=="
 }
