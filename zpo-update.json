@@ -4,18 +4,18 @@
   "format": 1,
   "app": "ZombiePanicOnline",
   "channel": "stable",
-  "version": "1.0.0-rc11",
-  "net_version": "1.0.0-rc11",
-  "title": "Zombie Panic Online V1.0-RC11",
-  "notes": "Zombie Panic Online V1.0 RC11 — correcciones de nuestra partida y GUARDAR Y CONTINUAR\n\nNovedades\n- Guardar partida (menú ESC del anfitrión), Guardar y salir, guardado automático al empezar cada nivel y cada 10 minutos.\n- CONTINUAR PARTIDA en el lanzador: el anfitrión elige la partida, abre una sala con el código de 7 cifras y cada amigo\n  entra con su mismo apodo para recuperar su héroe e inventario. Nadie tiene que enviar archivos.\n- El menú online pausa a todo el grupo.\n\nCorrecciones\n- Los trampolines ya no dejan atrapado a quien está lejos de los demás.\n- P3/P4 ya no se quedan sin disparar, sin usar objetos o atravesando su puerta después de saltar en un trampolín.\n- El bebé gigante del nivel 8 ya no aparece partido, duplicado o fuera de lugar en panorámico.\n- HUD sin textos superpuestos ni recortes.\n- Una conexión lenta o una pausa larga ya no corta la partida a los 5 segundos; si alguien se desconecta de verdad,\n  el lanzador dice quién y permite continuar desde el último guardado.\n- Más poses propias de AXEL y MIKA.\n\nTodos deben actualizar a RC11 para jugar juntos. Se conservan ROM, controles, apodos, ajustes, grabaciones e informes.",
-  "published": "2026-12-01T03:26:24Z",
+  "version": "1.0.0-rc12",
+  "net_version": "1.0.0-rc12",
+  "title": "Zombie Panic Online V1.0-RC12",
+  "notes": "Zombie Panic Online V1.0 RC12 — AUDIO ESPACIAL y VOLVER A LA PARTIDA\n\nNovedades\n- Audio espacial: cada uno oye lo que pasa cerca de SU personaje. Tus disparos y acciones siempre a volumen completo;\n  los de tus amigos y los enemigos se atenúan con la distancia y suenan a la izquierda o a la derecha. La música no\n  cambia. CONFIGURACIÓN → AUDIO: volumen general, música, efectos, alcance y paneo; también se activa/desactiva con ESC.\n- Si a alguien se le corta la conexión (o se le cierra el juego), la partida queda EN ESPERA para todos hasta 3 minutos.\n  Vuelve solo, o desde el lanzador con «VOLVER A LA PARTIDA»: recupera su personaje exactamente donde estaba y todos\n  siguen desde el mismo momento. Nadie más puede quedarse con su personaje.\n- CONTINUAR PARTIDA muestra la compatibilidad de cada guardado, el respaldo anterior y el tiempo de juego.\n\nCompatibilidad\n- Vuestras partidas guardadas con RC11 se continúan tal cual en RC12 (comprobado: misma partida, mismos resultados).\n- Todos deben actualizar a RC12 para jugar juntos. Se conservan ROM, controles, apodos, ajustes, grabaciones, guardados\n  e informes.",
+  "published": "2026-12-01T13:07:37Z",
   "installer": {
-   "name": "ZombiePanicOnline-V1.0-RC11-Setup.exe",
-   "size": 16475780,
-   "sha256": "99ca7d5e931cb02405275d64005b8b1fb98d9f0ba0b9bb90d6cbac73ab4f13fc",
-   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc11/ZombiePanicOnline-V1.0-RC11-Setup.exe"
+   "name": "ZombiePanicOnline-V1.0-RC12-Setup.exe",
+   "size": 16516477,
+   "sha256": "6e32bf7fb87181016d1afbc3ae77b7eb0429c2b60f9228972db2c98fdc91566c",
+   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc12/ZombiePanicOnline-V1.0-RC12-Setup.exe"
   }
  },
  "key_id": "8578e77898dbde33",
- "signature": "82S1QxZC6kejDHCK70y+MNviEV09gEx6bh7I30om55o14AzTNwmlaqxM4MjdvfcCP0AvPwdzQB5zI0DMsMETAA=="
+ "signature": "heoYffT3QRqfTM8218L37vXVJfAeYRrF601E0US6sq+7YRuj2buMPIR8TGXFlv1wcrwpTBGyRICdnGpm3/ELAA=="
 }
