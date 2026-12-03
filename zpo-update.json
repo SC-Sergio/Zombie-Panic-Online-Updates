@@ -4,18 +4,18 @@
   "format": 1,
   "app": "ZombiePanicOnline",
   "channel": "stable",
-  "version": "1.0.0-rc14",
-  "net_version": "1.0.0-rc14",
-  "title": "Zombie Panic Online V1.0-RC14",
-  "notes": "## Zombie Panic Online 1.0.0-rc14\n\n**Combate de cuatro jugadores sin perder munición, y AXEL y MIKA en el agua.**\n\n- Cuando los cuatro disparan sin parar en zonas muy llenas, el motor original se quedaba sin «hilos» (24): el disparo gastaba munición pero no salía, y además algunos enemigos o vecinos no aparecían. Ahora **nunca se gasta munición sin disparar**: si no cabe, el disparo sale en cuanto hay sitio (normalmente unos fotogramas después) y el juego reserva margen para que enemigos, vecinos y puertas sigan apareciendo.\n- **CAJA DE PANDORA**: con el motor lleno podía dejar al jugador congelado el resto del nivel. Corregido. El **SEÑUELO** ya no se gasta sin aparecer.\n- Corregido un caso del juego original que podía dejar un nivel **sin puerta de salida** si el motor estaba lleno justo cuando aparecía un vecino.\n- **MIKA nadando** ya tiene su pelo cobrizo, su pinza azul y su chaqueta índigo (antes se veía la gorra roja de Julie). **AXEL nadando** ya no tiene las ondas del agua pintadas de negro.\n- Tus **partidas guardadas** de RC11, RC12 y RC13 siguen funcionando (el cambio de la ROM es solo de arte).\n\nTodos debéis actualizar a 1.0.0-rc14 para jugar juntos. Pendiente: jefes después del nivel 8 sin comprobar con 4 jugadores.",
-  "published": "2026-12-01T21:59:24Z",
+  "version": "1.0.0-rc15",
+  "net_version": "1.0.0-rc15",
+  "title": "Zombie Panic Online V1.0-RC15",
+  "notes": "## Zombie Panic Online 1.0.0-rc15\n\n**Pulido a partir de la primera campaña completa jugada por tres personas.**\n\n- **Bonus de los niveles 9 y 17**: ya se puede salir por la puerta EXIT de cada uno, en cualquier orden. Antes nadie podía salir y había que votar el reinicio.\n- **Al salir por tu EXIT** sigues viendo la partida: la cámara pasa a un compañero que sigue jugando (← / → o DISPARAR para cambiar) y lo oyes desde donde está.\n- **Panorámico extendido y exploración libre**: puertas, vecinos, monstruos y héroes ya no desaparecen ni se cortan en la parte ancha de la imagen.\n- **Sonido**: cada jugador oye sus propios disparos y golpes a volumen completo; los de los demás, según la distancia.\n- **HUD** con iconos y cantidades mucho más grandes, y la puntuación y los vecinos rescatados (VEC) de cada jugador, también P3 y P4.\n- **Mapa del nivel** para cada uno: **M** abre y **N** cierra (mando: **R3** abre, **L3** cierra). Solo lo ve quien lo abre.\n- Pantalla de **selección de héroe** más clara, y aviso de quién debe pulsar un botón en la pantalla de contraseña.\n- **Menos tirones**: la grabación y los guardados ya no paran el juego cada minuto, y la imagen se dibuja aparte de la emulación.\n- **Fin de partida**: si alguien cierra, los demás ven «Pn cerró la partida» como un final normal. Las campañas terminadas aparecen como COMPLETADA.\n- Tus **partidas guardadas** de RC11 a RC14 siguen funcionando.\n\nTodos debéis actualizar a 1.0.0-rc15 para jugar juntos. Si notáis un tirón o un fallo, pulsad F10: el informe ahora dice qué parte tardó.",
+  "published": "2026-12-03T15:48:44Z",
   "installer": {
-   "name": "ZombiePanicOnline-V1.0-RC14-Setup.exe",
-   "size": 16524478,
-   "sha256": "8bf0953d6d16d1557e8bd64ea17659b265f0ef04187b78ec9247ab0666d4c398",
-   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc14/ZombiePanicOnline-V1.0-RC14-Setup.exe"
+   "name": "ZombiePanicOnline-V1.0-RC15-Setup.exe",
+   "size": 16566246,
+   "sha256": "2a03b637def9782b1ce33b0ebb2e32728c9229c01cd253a4467ae39113f432f3",
+   "url": "https://github.com/SC-Sergio/Zombie-Panic-Online-Updates/releases/download/v1.0.0-rc15/ZombiePanicOnline-V1.0-RC15-Setup.exe"
   }
  },
  "key_id": "8578e77898dbde33",
- "signature": "pIlKP33lhfcXHtxGZ4/We2hz1OJWLS7wfOHj+muKKJmxThWeUkzonF4mvpkdaYBwaoNhaHMNStdop38bBCuFAA=="
+ "signature": "Ot7+TDo14RD6Y+OAwPuahuzMcfeicGs9YTGf7E89td7KzmgLd2Q6ghhxqiRP3xDS3FUT863zFRxqis6dLRUEBA=="
 }
